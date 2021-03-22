@@ -1,0 +1,1 @@
+> # Welcome to the temitope_bankwithmint wiki!![Schematic Diagram](https://www.thoughtco.com/thmb/jCUFtYy4c3DihiyV27bnmxkHUkM=/2048x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/kr7ysztofwiringdiagram-5c4df148c9e77c0001f32271.jpg)
